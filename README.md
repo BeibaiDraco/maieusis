@@ -465,3 +465,5 @@ is planned and will be added as the preferred citation after it is published.
 
 See [LICENSE](LICENSE), [NOTICE](NOTICE), [AUTHORS.md](AUTHORS.md),
 [CONTRIBUTING.md](CONTRIBUTING.md), and [SECURITY.md](SECURITY.md).
+
+<sub>This work was supported in part by The Kavli Foundation’s 2025 NeuroData Discovery Award (NDD2025-0000000040).</sub>
